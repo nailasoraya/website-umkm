@@ -153,7 +153,7 @@ function renderProdukDinamis() {
   const unggulan = document.querySelector("#produk-unggulan");
 
   if (!grid || !ringkasan || !unggulan) {
-    console.warn("Target render produk belum lengkap.");
+    console.warn("Target render produk belum lengkap."); 
     return;
   }
 

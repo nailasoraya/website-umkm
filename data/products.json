@@ -1,0 +1,38 @@
+[
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "Kopi",
+    "price": 15000,
+    "stock": 50,
+    "featured": false,
+    "description": "Rasa klasik dengan aroma kuat untuk teman memulai hari."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non-kopi",
+    "price": 23000,
+    "stock": 25,
+    "featured": false,
+    "description": "Minuman matcha dengan rasa khas yang lembut."
+  },
+  {
+    "id": "butterscotch-latte",
+    "name": "Butterscotch Latte",
+    "category": "Kopi",
+    "price": 27000,
+    "stock": 10,
+    "featured": true,
+    "description": "Latte dengan cita rasa butterscotch yang manis."
+  },
+  {
+    "id": "salted-caramel-latte",
+    "name": "Salted Caramel Latte",
+    "category": "Kopi",
+    "price": 28000,
+    "stock": 0,
+    "featured": false,
+    "description": "Latte dengan perpaduan rasa karamel dan sedikit asin."
+  }
+]
