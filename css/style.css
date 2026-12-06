@@ -438,8 +438,12 @@ td {
     grid-template-columns: 1fr;
     gap: var(--space-4);
     align-items: center;
-    
 }
+
+.hero-product {
+  display: block;
+}
+
 .hero-image { width: 100%; border-radius: var(--radius-md); }
 
 .product-grid,
@@ -523,7 +527,7 @@ td {
 
 .js-product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--space-4);
 
 }
@@ -658,4 +662,20 @@ td {
 
 .form-feedback.success {
   color: #166534;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+}
+
+.product-card {
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.table-scroll caption {
+  caption-side: top;
 }
