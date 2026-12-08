@@ -113,7 +113,7 @@ function renderProducts(items) {
     produkGrid.append(createEmptyState());
     produkRingkasan.textContent = "0 produk ditemukan.";
     produkUnggulan.textContent = "Belum ada produk unggulan.";
-    setStatus("success", "Request berhasil, tetapi data kosong.");
+    setStatus("empty", "Request berhasil, tetapi data kosong.");
     return;
   }
 
